@@ -1,17 +1,21 @@
-# Reddit CLI
+# Reddit CLI: search and scrape Reddit from your terminal
+
+[![Reddit CLI: search and scrape Reddit from your terminal](docs/og-image.png)](https://spacecorps.github.io/Reddit-Cli/)
 
 [![Release](https://img.shields.io/github/v/release/SpaceCorps/Reddit-Cli?color=blue&label=version)](https://github.com/SpaceCorps/Reddit-Cli/releases/latest)
 [![CI](https://github.com/SpaceCorps/Reddit-Cli/actions/workflows/ci.yml/badge.svg)](https://github.com/SpaceCorps/Reddit-Cli/actions/workflows/ci.yml)
 [![Docs](https://img.shields.io/badge/docs-online-success)](https://spacecorps.github.io/Reddit-Cli/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-A blazing fast, native command-line tool and agent interface for scraping Reddit posts, comments, communities, and user profiles via [Apify](https://apify.com). Built in Rust Edition 2024 for developers and autonomous AI workflows.
+**Reddit CLI** is a command-line Reddit scraper. It searches and collects posts, comments, communities and user profiles through [Apify](https://apify.com), and prints clean YAML or JSON for scripts, research and AI agents. It is one native Rust binary; you need an Apify API token.
+
+[Install](#installation) · [Authentication](#prerequisites--authentication) · [Commands](#usage) · [Documentation](https://spacecorps.github.io/Reddit-Cli/) · [AI agent guide](https://spacecorps.github.io/Reddit-Cli/llms.txt)
 
 ---
 
 ## Highlights
 
-- ⚡ **Sub-3ms Startup**: Compiled as a native static binary with zero runtime dependencies. Executes in ~1–3 ms with no .NET, Node, or Python runtime needed.
+- ⚡ **Single Native Binary**: Written in Rust, with no .NET, Node.js or Python runtime to install.
 - 🔐 **OS Keystore Integration**: `reddit login` prompts for your token securely and saves it to native OS vaults (macOS Keychain, Linux Secret Service / Keyutils, Windows DPAPI).
 - 🔍 **Comprehensive Search & Scrape**: Search posts, comments, communities, and users; scrape discussion threads, comment hierarchies, and user profiles.
 - 🤖 **AI Agent Native**: Machine-readable `--json` output, standardized error envelopes with stable exit codes, and explicit `llms.txt` agent guidance.
@@ -143,6 +147,19 @@ reddit agent-readme --json
 --since <DATE>            Only posts after this date (YYYY-MM-DD)
 --comments-since <DATE>   Only comments after this date (YYYY-MM-DD)
 ```
+
+---
+
+## More SpaceCorps tools
+
+| Tool | What it does |
+|:---|:---|
+| [Twitter / X CLI](https://github.com/SpaceCorps/Twitter-Cli) | Search and scrape tweets, profiles and threads via Apify. |
+| [Stack Overflow CLI](https://github.com/SpaceCorps/Stackoverflow-Cli) | Questions, tags and answers from Stack Overflow via Apify. |
+| [YouTube CLI](https://github.com/SpaceCorps/Youtube-Cli) | Videos, channels, playlists and search results via Apify. |
+| [Product Hunt CLI](https://github.com/SpaceCorps/Producthunt-Cli) | Launches, products and topics from Product Hunt via Apify. |
+
+See [all SpaceCorps repositories](https://github.com/SpaceCorps). Built by [SpaceCorps](https://spacecorps.tech), the team behind the [Space3d](https://github.com/SpaceCorps/Space3d) game engine and the space MMO [SpaceCorps 2027](https://play.spacecorps.tech/).
 
 ---
 
